@@ -12,6 +12,9 @@ What You'll Find Here:
 • Accessibility: Resources to ensure your application is accessible to everyone, regardless of their abilities.
 • Design Tools: A list of recommended design tools and software to streamline your workflow.
 
+Accessibility exercise:
+• [Prism](https://thamaraiselvans2005.github.io/prism/#lang=ta&scale=200&width=232) — Compare the fixed and wrapping checkout buttons at 200% text size. Switch between Tamil and English. Which version keeps the full action readable without widening the screen?
+
 Getting Started:
 • Browse through the folders to find the design resource you need.
 • Read the accompanying guides and documentation to learn how to use each resource.
